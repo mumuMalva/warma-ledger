@@ -2,6 +2,8 @@
 
 一款轻量、可爱的本地记账 Android 应用：支出/收入/转账记账、多维度图表分析、渠道收支概览、AI 陪伴聊天与大模型直连，并支持从 GitHub Releases 自动检查更新。
 
+![应用展示](docs/app_show.jpg)
+
 ## 功能特性
 
 - **本地记账**：支持支出、收入、转账三类记录；多账户（微信、支付宝、银行卡、信用卡、现金等）；自定义收支分类；月度预算；支持编辑、删除、搜索账单与导出 JSON/CSV。
@@ -12,13 +14,6 @@
 - **AI 聊天记账**：支持 DeepSeek、OpenAI、Gemini（OpenAI 兼容）、硅基流动、通义千问、Kimi、智谱 GLM、Ollama 及自定义 OpenAI 兼容接口；支持获取模型列表、连接测试、SSE 流式回复、思考过程展示、账本上下文注入，以及对话自动识别账单入账（`<accounting>` 协议）。未配置 API Key 时自动回退到本地离线规则。
 - **主题与个性化**：多套主题色、深色模式、金额隐私隐藏、自定义 AI 名称/称呼/头像与系统提示词。
 - **在线更新**：启动时或手动从 `umouyoumou-del/warma-ledger` 的 GitHub Releases 获取最新版本，发现新版本后应用内下载 APK，并把安装包交给 Android 系统包管理器（`PackageInstaller` 会话）确认和安装。
-- **数据备份**：完整 JSON 备份导出/导入，CSV 账单导出，账号清空与恢复默认人设/头像。
-
-## 截图
-
-| 首页 | 渠道概览与支出曲线 | 账单明细 | 更新弹窗 |
-| --- | --- | --- | --- |
-| ![首页](docs/screenshot-home.png) | ![渠道与曲线](docs/screenshot-channels-curve.png) | ![账单明细](docs/screenshot-bills.png) | ![更新](docs/screenshot-update.png) |
 
 ## 版本与下载
 

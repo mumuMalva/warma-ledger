@@ -538,7 +538,7 @@
   function renderHome() {
     document.getElementById('btn-fab-add').style.margin = '-32px auto 0';
     const privUse = document.querySelector('#btn-toggle-privacy use');
-    if (privUse) privUse.setAttribute('href', state.theme.hideAmounts ? '#show' : '#hide');
+    if (privUse) privUse.setAttribute('href', state.theme.hideAmounts ? 'assets/icons.svg#show' : 'assets/icons.svg#hide');
     syncAvatars();
     const { year, month, ym } = getTargetYearMonth(homeMonthOffset);
     const todayStr = DATA.fmtDate(new Date());
@@ -3186,9 +3186,9 @@
     document.getElementById('btn-toggle-privacy').addEventListener('click', () => {
       state.theme.hideAmounts = !state.theme.hideAmounts;
       if (state.theme.hideAmounts) {
-        const u = document.querySelector('#btn-toggle-privacy use'); if (u) u.setAttribute('href', '#show');
+        const u = document.querySelector('#btn-toggle-privacy use'); if (u) u.setAttribute('href', 'assets/icons.svg#show');
       } else {
-        const u = document.querySelector('#btn-toggle-privacy use'); if (u) u.setAttribute('href', '#hide');
+        const u = document.querySelector('#btn-toggle-privacy use'); if (u) u.setAttribute('href', 'assets/icons.svg#hide');
       }
       saveState();
       refreshActiveView();
